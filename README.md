@@ -1,100 +1,41 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/night.svg">
+  <img src="art/day.svg" width="100%" alt="milka_161 in big pixel letters, with a cat living on the underscore">
+</picture>
+</p>
 
-<img src="./cat_heart.gif" width="110" alt="cute cat waving" />
+hi, i'm milka. i build things for fun: minecraft mods, little games, python tools and websites. certified cat person, communist, still learning :3
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=FF4FA3&center=true&vCenter=true&width=650&lines=hi%2C+i'm+milka_161+%F0%9F%8C%B8;web+dev+%E2%80%A2+cat+person+%E2%80%A2+music+lover;still+learning+%3A3" alt="Typing SVG" />
+## things i made
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff8fc7&height=120&section=header" width="100%" />
-
-<table align="center" width="100%">
+<table>
   <tr>
-    <td valign="top" width="50%">
-
-### 🌸 about me
-
-- 🌙 web developer building things for fun
-- 🐱 certified cat person
-- 🎨 into art + design on the side
-- ☭ Communist :3
-- ⋆｡‧˚ʚ still learning ɞ˚‧｡⋆
-
-</td>
-<td valign="top" width="50%">
-
-### 🌷 my stack
-
-<img src="https://img.shields.io/badge/HTML5-ff8fc7?style=for-the-badge&logo=html5&logoColor=ffffff" /><br>
-<img src="https://img.shields.io/badge/JavaScript-ff8fc7?style=for-the-badge&logo=javascript&logoColor=ffffff" /><br>
-<img src="https://img.shields.io/badge/Python-ff8fc7?style=for-the-badge&logo=python&logoColor=ffffff" /><br>
-<img src="https://img.shields.io/badge/Git-ff8fc7?style=for-the-badge&logo=git&logoColor=ffffff" />
-
-</td>
-</tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/milka161/woodfarm"><img src="art/woodfarm.png" width="100%" alt="two big spruces next to a bed and chests in minecraft"></a>
+      <p><b><a href="https://github.com/milka161/woodfarm">woodfarm</a></b><br>minecraft mod that cuts down big spruces, replants them and goes to bed at night</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/milka161/smoking-mod"><img src="art/smoking-mod.png" width="100%" alt="smoke rings in minecraft"></a>
+      <p><b><a href="https://github.com/milka161/smoking-mod">smoking-mod</a></b><br>smoke rings, emotes and a radio for minecraft. non-smokers get soap bubbles</p>
+    </td>
+  </tr>
 </table>
 
-<br>
+and some smaller python tools:
 
-<div align="center">
+- [usb-deadman-switch](https://github.com/milka161/usb-deadman-switch) locks your pc the moment a usb cable or stick is pulled
+- [panic-button](https://github.com/milka161/panic-button) closes every open window with one hotkey, then opens a surprise
+- [pulseboard](https://github.com/milka161/pulseboard) is a pink kanban board for your terminal
+- [vault-guard](https://github.com/milka161/vault-guard) locks a folder with a password. guess wrong and it's gone
+- [python.projects](https://github.com/milka161/python.projects) is where i started
 
-### ✨ github stats
+## i also draw
 
-<img src="https://github-stats-extended.vercel.app/api?username=byt787&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff79c6&icon_color=ff79c6&text_color=f8f8f2&ring_color=ff79c6" width="48%" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=byt787&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff79c6&text_color=f8f8f2&langs_count=8&v=2" width="38%" />
+<a href="https://github.com/milka161/just_art"><img src="art/drawing.jpg" align="right" width="170" alt="digital drawing of a person with brown hair and a purple shirt, without a face"></a>
 
-<br><br>
-<img src="https://streak-stats.demolab.com/?user=byt787&hide_border=true&background=0d1117&ring=ff79c6&fire=ff79c6&currStreakLabel=ff79c6&currStreakNum=f8f8f2&sideLabels=f8f8f2&sideNums=f8f8f2&dates=c9c9d1&border_radius=15" width="420" />
-<br><br>
+digital art, on an XPPen tablet without a display and a HUION Kamvas 16 with one. this one is my first drawing on the XPPen.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=byt787&bg_color=0d1117&color=f8f8f2&line=ff79c6&point=ff79c6&hide_border=true&area=true" width="90%" />
+the rest ends up in [just_art](https://github.com/milka161/just_art).
 
-</div>
-
-<br>
-
-<div align="center">
-
-### 🎀 projects
-
-<a href="https://github.com/byt787/just_art">
-  <img src="https://img.shields.io/badge/🎨_my_art-ff8fc7?style=for-the-badge&logoColor=ffffff&labelColor=ff4fa3" alt="My Art">
-</a>
-<br>
-<sub>i might post some of my art here ♡</sub>
-
-<br><br>
-
-<a href="https://github.com/byt787/python.projects">
-  <img src="https://img.shields.io/badge/🐍_my_python_%3A3-ff8fc7?style=for-the-badge&logoColor=ffffff&labelColor=ff4fa3" alt="My Python Projects">
-</a>
-<br>
-<sub>here are my first python projects ♡</sub>
-
-</div>
-
-<br>
-
-<div align="center">
-<img src="./slot_machine.gif" width="260" alt="cute slot machine animation" />
-
-<br><br>
-
-thanks for stopping by ‧₊˚ ⋅
-
-<p align="center">
-  plss buy me a coffee :3 ♡ <br>
-  I know you cant do it because I havent set it up yet :c
-</p>
-
-<p align="center">
-  <a href="https://buymeacoffee.com/milka_161" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Pls buy me a Coffee" width="150" ></a>
-
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=byt787&style=for-the-badge&color=ff8fc7&labelColor=ff4fa3" alt="profile views"/>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff8fc7&height=100&section=footer" width="100%" />
-</div>
+<br clear="both">
