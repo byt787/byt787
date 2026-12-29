@@ -22,13 +22,7 @@ hi, i'm milka. i build things for fun: minecraft mods, little games, python tool
   </tr>
 </table>
 
-and some smaller python tools:
-
-- [usb-deadman-switch](https://github.com/milka161/usb-deadman-switch) locks your pc the moment a usb cable or stick is pulled
-- [panic-button](https://github.com/milka161/panic-button) closes every open window with one hotkey, then opens a surprise
-- [pulseboard](https://github.com/milka161/pulseboard) is a pink kanban board for your terminal
-- [vault-guard](https://github.com/milka161/vault-guard) locks a folder with a password. guess wrong and it's gone
-- [python.projects](https://github.com/milka161/python.projects) is where i started
+my first python scripts are in [python.projects](https://github.com/milka161/python.projects).
 
 ## i also draw
 
