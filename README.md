@@ -18,7 +18,7 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/h-stats-night.svg"><img src="art/cards/h-stats-day.svg" width="98.5%" alt="a few stats"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=milka161&amp;border_radius=0&amp;card_width=820&amp;background=0f1c30&amp;border=254a57&amp;stroke=254a57&amp;ring=ffd27a&amp;fire=c98a3c&amp;currStreakNum=ffd27a&amp;sideNums=ffd27a&amp;currStreakLabel=cfe0ea&amp;sideLabels=cfe0ea&amp;dates=8fa9bd"><img src="https://streak-stats.demolab.com/?user=milka161&amp;border_radius=0&amp;card_width=820&amp;background=f8ecc9&amp;border=c98a3c&amp;stroke=c98a3c&amp;ring=c9403c&amp;fire=e8695c&amp;currStreakNum=c9403c&amp;sideNums=c9403c&amp;currStreakLabel=4a3a30&amp;sideLabels=4a3a30&amp;dates=8a5a2b" width="98.5%" alt="contribution streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milka161/milka161/stats/stats-night.svg"><img src="https://raw.githubusercontent.com/milka161/milka161/stats/stats-day.svg" width="98.5%" alt="contributions, active days and streaks of the last year, with one hill per week"></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/h-mods-night.svg"><img src="art/cards/h-mods-day.svg" width="98.5%" alt="things i made"></picture></h3>
