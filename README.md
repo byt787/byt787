@@ -18,7 +18,7 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/h-stats-night.svg"><img src="art/cards/h-stats-day.svg" width="98.5%" alt="a few stats"></picture></h3>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milka161/milka161/stats/stats-night.svg"><img src="https://raw.githubusercontent.com/milka161/milka161/stats/stats-day.svg" width="98.5%" alt="contributions, active days and streaks of the last year, with one hill per week"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milka161/milka161/stats/stats-night.svg"><img src="https://raw.githubusercontent.com/milka161/milka161/stats/stats-day.svg" width="98.5%" alt="contributions of the last year, current streak and longest streak"></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/h-mods-night.svg"><img src="art/cards/h-mods-day.svg" width="98.5%" alt="things i made"></picture></h3>
