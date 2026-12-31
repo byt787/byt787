@@ -1,13 +1,42 @@
-<p>
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/night.svg">
   <img src="art/day.svg" width="100%" alt="milka_161 in big pixel letters, with a cat living on the underscore">
 </picture>
 </p>
 
-hi, i'm milka. i build things for fun: minecraft mods, little games, python tools and websites. certified cat person, communist, still learning :3
+<p align="center">
+hi, i'm milka. i build things for fun: minecraft mods, little games, python tools and websites.<br>
+certified cat person, communist, still learning :3
+</p>
 
-## things i made
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Fabric_mods-D97706?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-tools_%26_scripts-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/C++-OpenGL-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML_%26_CSS-web-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=milka161&color=8b5cf6&style=flat-square&label=profile+views">
+</p>
+
+---
+
+## 📊 a few stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=milka161&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight" alt="milka's github stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milka161&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=milka161&hide_border=true&theme=tokyonight" alt="contribution streak">
+</p>
+
+---
+
+## 🛠️ things i made
 
 <table>
   <tr>
@@ -42,9 +71,11 @@ hi, i'm milka. i build things for fun: minecraft mods, little games, python tool
   </tr>
 </table>
 
-my first python scripts are in [python.projects](https://github.com/milka161/python.projects).
+more minecraft mods: [schematic-builder](https://github.com/milka161/schematic-builder) builds your litematica schematics by itself, block by block.
 
-## i also draw
+small python experiments live in [python.projects](https://github.com/milka161/python.projects), and random web bits in [html.projects](https://github.com/milka161/html.projects).
+
+## 🎨 i also draw
 
 <a href="https://github.com/milka161/just_art"><img src="art/drawing.jpg" align="right" width="170" alt="digital drawing of a person with brown hair and a purple shirt, without a face"></a>
 
