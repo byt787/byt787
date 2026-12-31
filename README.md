@@ -41,47 +41,14 @@ certified cat person, communist, still learning :3
 
 ## things i made
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/milka161/woodfarm"><img src="art/woodfarm.png" width="100%" alt="two big spruces next to a bed and chests in minecraft"></a>
-      <br><a href="https://github.com/milka161/woodfarm"><b>woodfarm</b></a>
-      <br><sub>cuts down big spruces, replants them and goes to bed at night</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/milka161/smoking-mod"><img src="art/smoking-mod.png" width="100%" alt="smoke rings in minecraft"></a>
-      <br><a href="https://github.com/milka161/smoking-mod"><b>smoking-mod</b></a>
-      <br><sub>smoke rings, emotes and a radio. non-smokers get soap bubbles</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/milka161/graffiti"><img src="art/graffiti.png" width="100%" alt="an orange cat, a pink heart and the word meow sprayed on a brick wall in minecraft"></a>
-      <br><a href="https://github.com/milka161/graffiti"><b>graffiti</b></a>
-      <br><sub>spray cans. paint on any wall and everybody on the server sees it</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/milka161/hotbar-cat"><img src="art/hotbar-cat.png" width="100%" alt="a small gray pixel cat sitting on the minecraft hotbar"></a>
-      <br><a href="https://github.com/milka161/hotbar-cat"><b>hotbar-cat</b></a>
-      <br><sub>a tiny cat that lives on your hotbar, begs for fish and sleeps at night</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/milka161/living-world"><img src="art/living-world.png" width="100%" alt="fireflies over a dark meadow in minecraft"></a>
-      <br><a href="https://github.com/milka161/living-world"><b>living-world</b></a>
-      <br><sub>footprints in the snow, puddles, fireflies and wind</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/milka161/death-replay"><img src="art/death-replay.png" width="100%" alt="a player fights a zombie while a creeper walks up from behind"></a>
-      <br><a href="https://github.com/milka161/death-replay"><b>death-replay</b></a>
-      <br><sub>shows how you died, from the outside and in slow motion</sub>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <b><a href="https://github.com/milka161/schematic-builder">schematic-builder</a></b> builds your litematica schematics by itself, block by block.
+<a href="https://github.com/milka161/woodfarm"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/woodfarm-night.svg"><img src="art/cards/woodfarm-day.svg" width="49%" alt="woodfarm: cuts down big spruces, replants them and sleeps at night"></picture></a>
+<a href="https://github.com/milka161/smoking-mod"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/smoking-mod-night.svg"><img src="art/cards/smoking-mod-day.svg" width="49%" alt="smoking-mod: smoke rings, emotes and a radio, soap bubbles for non-smokers"></picture></a>
+<a href="https://github.com/milka161/graffiti"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/graffiti-night.svg"><img src="art/cards/graffiti-day.svg" width="49%" alt="graffiti: spray cans for every wall, the whole server sees your art"></picture></a>
+<a href="https://github.com/milka161/hotbar-cat"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/hotbar-cat-night.svg"><img src="art/cards/hotbar-cat-day.svg" width="49%" alt="hotbar-cat: a tiny cat on your hotbar that begs for fish and naps"></picture></a>
+<a href="https://github.com/milka161/living-world"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/living-world-night.svg"><img src="art/cards/living-world-day.svg" width="49%" alt="living-world: footprints, puddles, fireflies and wind in the trees"></picture></a>
+<a href="https://github.com/milka161/death-replay"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/death-replay-night.svg"><img src="art/cards/death-replay-day.svg" width="49%" alt="death-replay: shows how you died, from the outside and in slow motion"></picture></a>
+<a href="https://github.com/milka161/schematic-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/schematic-builder-night.svg"><img src="art/cards/schematic-builder-day.svg" width="98.5%" alt="schematic-builder: builds your litematica schematics by itself, block by block"></picture></a>
 </p>
 
 small python experiments live in [python.projects](https://github.com/milka161/python.projects), and random web bits in [html.projects](https://github.com/milka161/html.projects).
