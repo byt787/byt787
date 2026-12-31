@@ -23,6 +23,14 @@ certified cat person, communist, still learning :3
 
 ---
 
+## 🧰 stuff i work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,js,git,github,gradle,linux,idea,vscode&theme=dark&perline=12" alt="tech i use">
+</p>
+
+---
+
 ## 📊 a few stats
 
 <p align="center">
@@ -79,3 +87,9 @@ digital art, on an XPPen tablet without a display and a HUION Kamvas 16 with one
 the rest ends up in [just_art](https://github.com/milka161/just_art).
 
 <br clear="both">
+
+---
+
+<p align="center">
+  <sub>thanks for stopping by — have a cat 🐈‍⬛</sub>
+</p>
