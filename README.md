@@ -26,11 +26,6 @@ certified cat person, communist, still learning :3
 ## 📊 a few stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=milka161&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight" alt="milka's github stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milka161&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="most used languages">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=milka161&hide_border=true&theme=tokyonight" alt="contribution streak">
 </p>
 
