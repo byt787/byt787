@@ -43,38 +43,46 @@ certified cat person, communist, still learning :3
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/milka161/woodfarm"><img src="art/woodfarm.png" width="100%" alt="two big spruces next to a bed and chests in minecraft"></a>
-      <p><b><a href="https://github.com/milka161/woodfarm">woodfarm</a></b><br>minecraft mod that cuts down big spruces, replants them and goes to bed at night</p>
+      <br><a href="https://github.com/milka161/woodfarm"><b>🌲 woodfarm</b></a>
+      <br><sub>cuts down big spruces, replants them and goes to bed at night</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/milka161/smoking-mod"><img src="art/smoking-mod.png" width="100%" alt="smoke rings in minecraft"></a>
-      <p><b><a href="https://github.com/milka161/smoking-mod">smoking-mod</a></b><br>smoke rings, emotes and a radio for minecraft. non-smokers get soap bubbles</p>
+      <br><a href="https://github.com/milka161/smoking-mod"><b>💨 smoking-mod</b></a>
+      <br><sub>smoke rings, emotes and a radio. non-smokers get soap bubbles</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/milka161/graffiti"><img src="art/graffiti.png" width="100%" alt="an orange cat, a pink heart and the word meow sprayed on a brick wall in minecraft"></a>
-      <p><b><a href="https://github.com/milka161/graffiti">graffiti</a></b><br>spray cans for minecraft. paint on any wall and everybody on the server sees it</p>
+      <br><a href="https://github.com/milka161/graffiti"><b>🎨 graffiti</b></a>
+      <br><sub>spray cans. paint on any wall and everybody on the server sees it</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/milka161/hotbar-cat"><img src="art/hotbar-cat.png" width="100%" alt="a small gray pixel cat sitting on the minecraft hotbar"></a>
-      <p><b><a href="https://github.com/milka161/hotbar-cat">hotbar-cat</a></b><br>a tiny cat that lives on your hotbar, begs for fish and sleeps at night</p>
+      <br><a href="https://github.com/milka161/hotbar-cat"><b>🐈 hotbar-cat</b></a>
+      <br><sub>a tiny cat that lives on your hotbar, begs for fish and sleeps at night</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/milka161/living-world"><img src="art/living-world.png" width="100%" alt="fireflies over a dark meadow in minecraft"></a>
-      <p><b><a href="https://github.com/milka161/living-world">living-world</a></b><br>footprints in the snow, puddles, fireflies and wind for minecraft</p>
+      <br><a href="https://github.com/milka161/living-world"><b>✨ living-world</b></a>
+      <br><sub>footprints in the snow, puddles, fireflies and wind</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/milka161/death-replay"><img src="art/death-replay.png" width="100%" alt="a player fights a zombie while a creeper walks up from behind"></a>
-      <p><b><a href="https://github.com/milka161/death-replay">death-replay</a></b><br>shows how you died in minecraft, from the outside and in slow motion</p>
+      <br><a href="https://github.com/milka161/death-replay"><b>💀 death-replay</b></a>
+      <br><sub>shows how you died, from the outside and in slow motion</sub>
     </td>
   </tr>
 </table>
 
-more minecraft mods: [schematic-builder](https://github.com/milka161/schematic-builder) builds your litematica schematics by itself, block by block.
+<p align="center">
+  <b>🏗️ <a href="https://github.com/milka161/schematic-builder">schematic-builder</a></b> builds your litematica schematics by itself, block by block.
+</p>
 
 small python experiments live in [python.projects](https://github.com/milka161/python.projects), and random web bits in [html.projects](https://github.com/milka161/html.projects).
 
