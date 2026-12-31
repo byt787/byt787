@@ -11,6 +11,7 @@ G = {
  'u': "||#  #|#  #|#  #|#  #| ###", 'v': "||#   #|#   #| # #| # #|  #", 'w': "||# # #|# # #|# # #|# # #| # #", 'x': "||#   #| # #|  #| # #|#   #", 'y': "||#  #|#  #|#  #|#  #| ###|   #|###",
  'z': "||####|   #| ##|#|####", '-': "||||###", '.': "||||||#", ',': "|||||| #| #|#", ' ': "  ",
  '0': " ##|#  #|#  #|#  #|#  #|#  #| ##", '1': " #|##| #| #| #| #|###", '2': " ##|#  #|   #|  #| #|#|####", '3': "###|   #|   #| ##|   #|   #|###", '6': " ##|#|#|###|#  #|#  #| ##",
+ '4': "#  #|#  #|#  #|####|   #|   #|   #", '5': "####|#|###|   #|   #|   #|###", '7': "####|   #|   #|  #|  #| #| #", '8': " ##|#  #|#  #| ##|#  #|#  #| ##", '9': " ##|#  #|#  #| ###|   #|   #| ##",
  '+': "||  #|  #|#####|  #|  #", ':': "|||#|||#", "'": "#|#", '_': "||||||####", '/': "    #|   #|   #|  #| #| #|#", '!': "#|#|#|#|#||#",}
 G = {c: [r.ljust(max(map(len, g.split('|')))) for r in (g.split('|') + [''] * 9)[:9]] for c, g in G.items()}
 
@@ -52,7 +53,7 @@ def jpeg(pic, x, y, w, h):
 
 def title(t): return [t['letter'], t['light'], t['shade']]
 
-def save(name, theme, W, H, label, out):
-    os.makedirs(os.path.join(here, "cards"), exist_ok=True)
+def save(name, theme, W, H, label, out, folder=os.path.join(here, "cards")):
+    os.makedirs(folder, exist_ok=True)
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}">{"".join(out)}</svg>'
-    open(os.path.join(here, "cards", f"{name}-{theme}.svg"), "w", encoding="utf-8", newline="\n").write(svg); print(name, theme, W, H, len(svg) // 1024, "KB")
+    open(os.path.join(folder, f"{name}-{theme}.svg"), "w", encoding="utf-8", newline="\n").write(svg); print(name, theme, W, H, len(svg) // 1024, "KB")

@@ -1,0 +1,27 @@
+name: stats card
+on:
+  schedule:
+    - cron: '20 */3 * * *'
+  push:
+    branches: [main]
+    paths: [art/stats.py, art/pixel.py, .github/workflows/stats.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 art/stats.py out
+      - name: put the card into its own branch, always as a single commit
+        run: |
+          cd out
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "stats card"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats
