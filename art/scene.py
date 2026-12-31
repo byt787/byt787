@@ -120,4 +120,5 @@ def scene(name):
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W * S}" height="{H * S}" shape-rendering="crispEdges" role="img" aria-label="{label}"><style>{css}{still}</style>{"".join(out)}</svg>'
     open(os.path.join(here, name + ".svg"), "w", encoding="utf-8", newline="\n").write(svg); print(name, len(svg) // 1024, "KB")
 
-for n in THEMES: scene(n)
+if __name__ == '__main__':
+    for n in THEMES: scene(n)
