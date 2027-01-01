@@ -19,6 +19,7 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milka161/milka161/stats/stats-night.svg"><img src="https://raw.githubusercontent.com/milka161/milka161/stats/stats-day.svg" width="98.5%" alt="contributions of the last year, current streak and longest streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/lately-night.svg"><img src="art/cards/lately-day.svg" width="98.5%" alt="lately: the newest commits in my repos, mod downloads and stars, updated once a day"></picture>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cards/h-mods-night.svg"><img src="art/cards/h-mods-day.svg" width="98.5%" alt="things i made"></picture></h3>

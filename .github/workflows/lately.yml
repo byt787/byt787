@@ -1,0 +1,36 @@
+name: lately
+on:
+  schedule:
+    - cron: '37 16 * * *'
+    - cron: '37 20 * * *'      # only does something if the first one was skipped
+  push:
+    branches: [main]
+    paths: [art/lately.py, .github/workflows/lately.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lately
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 art/lately.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: commit if there is something new
+        run: |
+          git config user.name "milka161"
+          git config user.email "231957984+milka161@users.noreply.github.com"
+          git add art/numbers.csv art/cards/lately-day.svg art/cards/lately-night.svg
+          git diff --staged --quiet && exit 0
+          git commit -qm "$(tail -n 1 art/numbers.csv | awk -F, '{print "numbers for " $1 ": " $3 " downloads, " $2 " stars"}')"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
